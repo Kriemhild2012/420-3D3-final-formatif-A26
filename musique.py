@@ -1,3 +1,7 @@
+from models.composite.composant_audio import ComposantAudio
+from models.composite.feuille_audio import Chanson
+from models.composite.composite_audio import Album, Playlist
+
 # ============================================================
 # musique.py
 # Système de gestion de musique — SoundBox
@@ -11,7 +15,7 @@
 # ============================================================
 # Chanson
 # ============================================================
-
+'''
 class Chanson:
     def __init__(self, titre: str, artiste: str, duree: float):
         self._titre   = titre
@@ -125,7 +129,7 @@ class Playlist:
         for e in self._elements:
             e.afficher(indent + 1)
 
-
+'''
 # ============================================================
 # Programme principal — pour tester
 # ============================================================
