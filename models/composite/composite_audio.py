@@ -21,7 +21,7 @@ class Composite(ComposantAudio):
 
 	@override
 	def get_titre(self) -> str:
-		return self._titre
+		return self.titre
 
 	@override
 	def duree_totale(self) -> float:

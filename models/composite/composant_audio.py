@@ -3,7 +3,7 @@ from abc import ABC, abstractmethod
 class ComposantAudio(ABC):
 
 	def __init__(self, titre: str):
-		self._titre = titre
+		self.titre = titre
 
 	@abstractmethod
 	def nombre_pistes(self) -> int:

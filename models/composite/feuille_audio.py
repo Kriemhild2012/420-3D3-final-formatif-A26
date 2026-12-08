@@ -13,7 +13,7 @@ class Chanson(FeuilleAudio):
 		return 1
 
 	def get_titre(self) -> str:
-		return self._titre
+		return self.titre
 
 	def duree_totale(self) -> float:
 		return self._duree
