@@ -52,7 +52,7 @@ bibliotheque.ajouter(playlist_route)
 def _vers_dict(composant, niveau=0):
     icones = {Chanson: "🎵", Album: "💿", Playlist: "📋"}
     icone  = icones.get(type(composant), "•")
-    nom    = getattr(composant, "nom", None) or getattr(composant, "titre", str(composant))
+    nom    = getattr(composant, "titre", None) or getattr(composant, "titre", str(composant))
     mins, secs = divmod(int(composant.duree_totale()), 60)
     node = {
         "nom":     nom,
