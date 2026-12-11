@@ -1,0 +1,35 @@
+classDiagram
+  class Album {
+    afficher(indent: int) None
+  }
+  class Chanson {
+    afficher(indent: int) None
+    duree_totale() float
+    get_titre() str
+    nombre_pistes() int
+  }
+  class ComposantAudio {
+    titre : str
+    afficher(indent: int)* None
+    duree_totale()* float
+    get_titre()* str
+    nombre_pistes()* int
+  }
+  class Composite {
+    afficher(indent: int) None
+    ajouter(composant: ComposantAudio) None
+    duree_totale() float
+    get_titre() str
+    nombre_pistes() int
+    retirer(composant: ComposantAudio) None
+  }
+  class FeuilleAudio {
+  }
+  class Playlist {
+    afficher(indent: int) None
+  }
+  Album --|> Composite
+  Composite --|> ComposantAudio
+  Playlist --|> Composite
+  Chanson --|> FeuilleAudio
+  FeuilleAudio --|> ComposantAudio
